@@ -22,6 +22,10 @@ For more detailed descriptions: [Download CV ↓](https://drive.google.com/uc?ex
 
 {{< timeline >}}
 
+{{< timelineItem icon="code" header="Robotics Simulation - Neura Robotics" badge="October'26 - Present" subheader="📍 On-site, Metzingen, Germany 🇩🇪" >}}
+Working as a Robotics Simulation Engineer for building the data generation, testing, benchmarking and validation stack for Robotics Foundation Models.
+{{< /timelineItem >}}
+
 {{< timelineItem icon="code" header="Robotics Engineer (Contractor) - Eight Vectors" badge="Nov'25 - May'26" subheader="🌐 Remote" >}}
 Working as a Robotics Engineer with a Singapore-based startup, Eight Vectors. Led the development of a pilot-ready ROS 2-based intelligent driver assistance systems (iDAS) for industrial MHEs (forklifts, reach trucks, order pickers). Also worked with a Zurich-based company (Anybotics) as a service provider for ROS 1 -> ROS 2 migration of their robotics software stack.
 {{< /timelineItem >}}
