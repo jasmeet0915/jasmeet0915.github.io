@@ -56,13 +56,61 @@ And finally, I decided to ditch the idea of pursuing Masters and continue lookin
 
 ## Finding New Opportunities & Automating Cold Outreach with Agents
 
+This was the most trouble some part. Finding the right opportunities. All the good opportunities I found in India sadly did not offer the compensation I was looking for. Rather than compromising, I decided I would start looking outside. But it was not easy. I decided to take the same pathway I have always taken before: instead of polishing how your profile looks, start doubling down on showcasing your skills with your projects. So thats what I did. I started doubling down on `artemis_mission_simulator`. However, this alone is not enough. You have to do cold outreach, especially if you want to tap into a community outside of your geographical region. And this is the part which troubled me the most. Cold outreach is like a rabbit hole. You can spend all day finding people to reach out to, curating the perfect emails for them, and not pay attention to the other part which matters even more: showcase your work!
+
+So in order to exit this rabbit hole of cold outreach, I built *dhindora*: a cold outreach tool which uses AI agents in the background to find leads and PoCs online based on a profile and description that I provide and writes a curated emails for each of them. The tool ran as a cron job everyday on machine at 11:30 pm in the night so I would have a fixed number of outreach emails and profiles to review the next day. No more falling into a rabbit hole of outreach! Nice!
+
+And it worked! I was able to reach out and connect with a lot of from robotics communities outside of India. And this is where I got in touch with Neura Robotics from Germany for the position of a Robotics Simulations Expert in their Foundations Model Team! After 3 rounds of interviews spanning a duration of 2 months, I finally got an offer in my hand that felt right. 
+
+So I finally, I took the hard decision of changing countries and moving to Germany in September this year!
 
 ## The Uncharted Territories Arc Begins: Hallo Germany!
 
+Finally, welcome to the present where I am navigating "The Uncharted Territories Arc" of my year. Firstly, I started my work as a Robotics Simulation Engineer in the Testing, Benchmarking and Evaluation team of foundation models at Neura Robotics on 1st of October and I am loving it!! Below is my favorite photo from the first few days at Neura with our own Humanoid, 4NE1 Gen3:
+
+But what do I mean by "Uncharted Territories"? Is just about moving to a new completely new country? Well, that is a part of it, sure. But it doesn't end there. There are many levels to it.
+
+First, yes, definitely moving to a completely new country is the biggest part of the uncertainties. This was my first time travelling outside of India. This is my first time living alone, away from my family, away from comfort. I don't know the language. I don't know how to cook. Basically the whole package of living alone. I have never done this before! And not knowing the language definitely does not make things easier :( Everything from understanding the paperwork for basically everything (that's how Germany does it) to grocery shopping has a learning curve. And to top it all off, I spent arguably the best part of the whole year aways from my home! I missed Diwali. I missed Christmas. I am missing New Year. I missed a major family event :\ 
+
+Secondly, the work. Leaving the world of classic mobile robots (which is a very well researched are of robotics), I have suddenly landed at the frontier of robotics with AI & Founation Models. And this is a very very big paradigm shift for me. I have never worked on AI before. I mean, I have done some computer vision and image processing work but I have only went as far as object detection. But this world of VLAs. Man this is completely new. It took me several weeks even to make sense of the things that my fellow collegues were talking about!
+
+To top it all of, this is my first time working in a company as big as Neura Robotics - in terms of scale and in terms of workforce. Before this, I have only worked in teams that were less than 10 in quantity and more or less focused on building one product. Neura is over 1500 employees focusing on a whole catalogue of products. And if you don't realise it yet, let me tell you. It is definitely not the same. This difference changes a lot.
+
+But, all that said, all this is clearly very daunting but at the end of the day, I enjoy having so many new challenges at my hand. And I am absolutely loving it!
+
 ## The Much Needed Side Quests
+
+This year, luckily, I also had a chance to indulge myself into a lot side quests. And, even though I call them side quests, they are arguably one of the major highlights and I hope I can continue with them the next year as well. Here is a summary of all the side quests:
 
 ### Started my Calisthenics Journey
 
+Believe it or not, this year I started doing Calisthenics!
+
+From roughly Arpil to July, I joined a Calisthenics Academy and started training on various calisthenics skills and in general push/pull strenght workouts with some mobility sessions in between. And this was awesome. This has been my most physically active year since, well, I started my college back in 2019. I am so glad, that I finally took this step.
+
+Yes above is photo of me doing a full backlever. Even I cannot believe it. But yes. I unlocked a backlever, elbow lever, L Sit hold, partial planche position, 8 body weight pull ups and a multi second handstand hold. This is definitely not the end and next year I am coming for that Muscle Up. Letsss gooooooooo.
+
 ### Getting back in touch with my Art
 
+This year I also got a lot of time to get back in touch with my favorite hobby: putting on headphones, forgetting the world, and just start drawing. It became my hobby to just pack all my stationary, go to a cafe, order a hazelnut iced latte and draw like there is no tomorrow. I finally got to put my 6 year old alcohol markers set to good use. Here are some of the best artworks that I made during all this time:
+
+And don't worry, I am still following the same routine here. Only the cafe and the coffee is different :)
+
 ### Getting back to my hobby of Reading Fiction
+
+This is another side quest which very unexpectedly became a major part of my life in just a few weeks. All thanks to my brother who introduced me to the amazing folks at the Delhi NCR Book Club that met every weekend in our favorite cafe. I started attending, quite reluctant of the whole idea if I am being honest. But man, I loved it. The people, the discussions, the vibe and yes obviously the books. It became something to look forward to every week and frankly it had been a long time since I had something like this in my life.
+
+With the help of the bookblub, I was able to read 4 books this year with a 5th one just nearing its end! Here is the list with one line description if anyone is interested:
+
+ * Mindset: a non-fiction book that talks about what mindset is. Came in very handy during my GRE prep
+ * World War Z: needs no introduction. But one thing for sure, no hate to the movie (I love the movie) but this book is its own thing. And it is amazing.
+ * Full Moon Coffee House: a Japanese fiction about a cafe run by cats that finds you when you need it the most. If that doesn't intrigue you, then I don't know what will ¯\_(ツ)_/¯
+ * Upgrade: intriguied in genetics from the latest Spiderman movie, I read this fiction about a person getting genetically upgraded and getting caught in an interesting mess of family, morals, duties, etc.
+ * Pompeii (current read): a fictional story around the real volcanic eruption event of Mount Vesuvius in Pompeii.
+
+And I have lots in store for the next year's TBR which obviously I have brought here with myself to Germany. Going to a cafe every with a book in hand or artwork in mind has become something I look forward to every week now!
+
+
+And this is it! This was a full dump/rant of everything that happened with me this year. And I am definitely looking forward to the next year, with a different even more challenging arc in anime of my life. Until next time!
+
+He-man until next time gif here
