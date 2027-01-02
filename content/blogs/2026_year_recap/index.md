@@ -8,53 +8,86 @@ series_order: 1
 ---
 
 {{< lead >}}
-As we come near the end of this year, I have also succumed to the urge of writing this "2026 Year Recap" blog because, *spolier alert*, this year has been a freakin' wild ride 
+As we start this new year, I have also succumbed to the urge of writing a "2026 Year Recap" blog because, *spoiler alert*, it was a freakin' wild ride 
 {{< /lead >}}
 
-## Decision of Pursuing Masters, Giving GRE & Eventually Buying a PS5
+To make sense of 2026, we have to start with a quick prologue of what happened in 2025.
 
-I know I know, that title seems a bit weird :p, but lemme explain
+## **Prologue:** Planning for Master's, Taking the GRE & Buying a PS5
 
-So back in mid 2025 I decided to leave my full time role as a Robotics Engineer at Peer Robotics after roughly 2 years & begin preparations for the GRE exam to be able to apply for Master's degree programmes in Robotics Control.
+I know, I know. "Buying a PS5" looks like an outlier above, but lemme explain
 
-It was definitely not an easy decision & going back to studying for a competitive exam with periodic JEE flashbacks was definitely not a charming motivation. For those of you who don't know, GRE is a competitive exam for your quantitative and verbal skills that many universities use as a parameter for your admission decision and JEE is India's most competitive entrance exam for engineering universities covering Physics, Maths and Chemistry.
+Back in mid 2025, I decided to leave my full time job as a Robotics Engineer after roughly 2 years so I could focus on preparing for the GRE in order to apply for international grad schools in Robotics.
 
-So to compensate for the missing motivation, I promised myself that I would give the GRE -> score 320+ out of 340 and then buy a PS5 for myself as a prize. Fast forward to September 2025 I gave the GRE exam and...drumroll please... I scored 313 out of 340 :\ So no PS5 just yet. I shifted my focus to training my brain for solving questions quickly, with high accuracy and gave my second attempt in October 2025 and...drumroll again... I scored 324/340 !! I was so happy that right after the exam, I took the car, picked up my friend from his office, went to the mall and bought a freaking PS5 right there and then. Oh man that feeling was something else. 
+For those of you who don't know, GRE is a competitive exam that tests your quantitative and verbal skills and is (now, was) needed by many of the elite universities. Going back to studying was absolutely not an easy decision. Especially after leaving a stable income and the onset of periodic flashbacks of JEE (another competitive exam in India). 
 
-I guess you know what followed next: lots of Ghost of Tsushima, The Last of Us Series, Uncharted 4, and much much more (Still going strong btw with RDR2 💪) And yes I did not forget to acutally send in my masters applications to universites as well with whatever time I had in between.  
+So, like Reinforcement Learning, I created a reward system for myself. I decided that if I score 320+ out of 340 in GRE, I would buy myself a PS5. Big brain move, huh?
 
-## Working Remotely as a Robotics Constractor
+Fast forward to September 2025 I took the exam and...drumroll please... I scored 313 out of 340 - so, no PS5 just yet :\
 
-This chapter covers all the way from November 2025 to the end of May 2026. Since the most daunting part of the Master's application was already over and if I go for the studies it would be next year, I decided I would start applying for full time contractual roles while I waited for the Results. That is when I found Eight Vectors, a startup based in Singapore and we worked out an arrangement where I would work as a full time contractor on a monthly retainer fully remote from India. And I loved it! 
+After some analysis, I quickly shifted my focus on training my brain for solving questions quickly and with high accuracy. Brain is also a muscle, right? So, like any other muscle, I started doing "quantitative training" 10-15 sets of 20 reps each, targeting 20 minutes per set every day.
 
-I started working from cafes around my home with my brother who is a kind of a pro at remote work considering he has been doing it for roughly 5 years now. With Eight Vectors, I led the development of their product, Zenita, which was a ROS 2-based iDAS (Intelligent Driver Assistance System) for Material Handling Equipment in warehouses. Through this work, I also got a chance to work with Anybotics (yes The Anybotics from Zurich) on migration of their whole robotics software stack from ROS 1 to ROS 2. All in All this was a good experience.
+With this, I made my second attempt in October 2025 and...drumroll again... I finally scored a 324/340 🎉 !! Now what's next? As you might have guessed, weeks of *Ghost of Tsushima*, *The Last of Us Series*, *The God of War Series*, *The Uncharted Series*, the *Spider-Man Series*, and so so much more. And don't worry, somewhere in between I did manage to send in all my Master's applications as well.
 
-## Back to Open Source & Launching my First 3D Printed Product (Well, Kind of)
+{{<figure src="ps5_edited.jpg" alt="Holding a PS5 controller in front of a monitor showing a game's start screen" caption="A photo commemorating the end of The Last of Us Part II for me. It remains, to this day, the best game for me :')">}}
 
-This time period also gave me a chance to get back to the world of open source robotics. Since open source has been the only source where I have learned everything about Robotics from, it has always been my goal to build in public and open source whatever I make on my own. 
+## **Chapter 1:** Cafes, Contracts & Remote Robotics
 
-I contributed back to Gazebo for the first time after the end of my GSoC project back in 2023 with a system plugin that lets you simulate LEDs. You can write all about the plugin in this 2 part blog series: 
+This chapter covers all the way from November 2025 to the end of May 2026.
 
-Meanwhile, I also started building (and still am) `artemis_mission_simulator` where I am planning to simulate the whole Artemis Missions by NASA using whatever actual data I can find: elevations, planetary ephemerides, etc.
+With the GRE done in October 2025 and the first semester not starting until August or September 2026, I had almost a year with nothing planned.
 
-{{< alert >}}
-I would be giving a talk next year on 31st January at Robotics and Simulations devroom at FOSDEM, Belgium about "Making Space Robotics Simulation the Right Way". Do join in if you can! Would love to meet you!
+So, while I waited for the results of my applications, I decided I would start applying for full time contractual roles in robotics with a clear timeline and preferably fully remote. This is tough to find in robotics, but not impossible. Luckily, after some time, I was able to find what I was looking for with a Singapore-based startup. 
+
+During my contract, I led the development of a ROS 2-based iDAS (Intelligent Driver Assistance System) for Material Handling Equipment in warehouses and also got a chance to work with ANYbotics (yes, The ANYbotics from Zurich) on migrating their whole robotics software stack from ROS 1 to ROS 2. And I was able to do all of that fully remote.
+
+Now when I say fully remote, I do not mean a home office. I mean I worked from a cafe near my house. And it was awesome! The routine of going to a cafe casually in the morning, ordering a "Classic Cold Coffee", working on my Gazebo Simulations while also meeting other fellow remote workers was definitely the highlight.
+
+{{<figure src="cafe_work_edited.jpg" alt="Laptop running a forklift simulation in Gazebo and RViz, with a cafe counter in the background" caption="My office for the day: A Macbook, Gazebo, RViz and a cafe counter within walking distance ☕">}}
+
+## **Chapter 2:** Back to Open Source & My First 3D Printed Product (kind of)
+
+This time period also allowed me to get back to the world of open source robotics.
+
+I finally got back to contributing to Gazebo Simulator, a long time after my last contribution during GSoC 2023. This time, I built a system plugin for simulating LEDs, and it got [merged into Gazebo itself](https://github.com/gazebosim/gz-sim/pull/3353) 🎉 You can read all about it with a detailed guide on making system plugins, in this 2-part blog series starting with [Gazebo System Plugins for Beginners - Part 1](/blogs/beginner-gazebo-system-plugin-guide-1/).
+
+{{<figure default=true src="/blogs/beginner-gazebo-system-plugin-guide-1/featured.gif" alt="Tom the cat dancing in Gazebo under a color-changing disco light" caption="Tom dancing under a disco light simulated with the LED plugin. Peak robotics research, obviously.">}}
+
+Hyped by the Artemis mission launches by NASA, I also started (and still am) building [artemis_mission_simulator](https://github.com/jasmeet0915/artemis_mission_simulator) during this period. With this project, I am simulating the whole Artemis missions on the Moon using whatever actual data I can find from open NASA sources: elevations, planetary ephemerides, etc.
+
+{{< alert "bullhorn" >}}
+I'll be [giving a talk](https://fosdem.org/2027/schedule/event/fosdem-2027-11544-making-space-robotics-simulations-the-right-way/) on 31 Jan 2027 in the Robotics and Simulation devroom at FOSDEM, Belgium on "Making Space Robotics Simulations the Right Way". Do join in if you can! Would love to meet you!
 {{< /alert >}}
 
-I have also been a hobbyist 3D printing nerd for quite some time now and when my brother (who is a hobbyist DJ btw) came to me with the idea of making something as a giveway souvenir for one his shows, I jumped at this opportunity to showoff my creative side and made [The Best 3D Printed Merch for Your Music Events] and also wrote about the whole process in my blog, [Making the Perfect 3D Printed Giveaway for Brother's DJ Event]. Everyone who received the merch were super impressed and that gave me the motivation to finally launch my first 3D Printed product and a shop page on my website. I posted an Instagram Reel which reached over 72k views (not completely organic thoug, had to boost) and I received a lot genuine enquries but none of them worked out. Either the required quantity was just too much, or too less. But I did manage to sell to pieces...to an old friend from school who 2 pieced for himself and his girlfriend, but it still counts ¯\_(ツ)_/¯
+{{<figure default=true src="artemis_lroc_vs_sim.gif" alt="Real lunar orbiter images of Shackleton crater next to the same view simulated in Gazebo" caption="Sneak peek to what I'll be showcasing in the talk. Shackleton crater in November 2011: real images from NASA's Lunar Reconnaissance Orbiter (left) vs my simulation in Gazebo (right)">}}
 
-A very big shoutout to my friend who lended his Bambu Lab A1 for my prints because my old Ender 3 is just isn't capable of it anymore. Sadly, I have stopped the production (for now ;)) but I still have some stock from the last batch remaining so if you are interested, hit me up. And btw, like I said, I love open source so the designs and the whole tutorial for assembling is also open source over at my Instructables.
+This year, I also got to something that I had been planning for a long time: launch my own 3D printed product. It was a very simple fidget toy + keychain combo shaped as a miniature DJ console which I designed as giveaway merch for my brother's DJ event.
 
-## The Masters Application Results Arrive, The much needed Trip & The Beginning of Uncertainities
+During the event, everyone who received the merch was super impressed and that gave me the motivation to finally launch this as my first ever 3D printed product with an official [shop](/shop/dj-console-fidget-keychain/) page on my website. I advertised through an Instagram Reel which reached over 72k views (not completely organic though, had to boost) and received a lot of genuine enquiries but none of them worked out. Either the required quantity was just too much or too little. However, I did manage to sell 2 pieces...to an old friend from school who bought them for himself and his girlfriend. I count this as a win ¯\\\_(ツ)\_/¯
 
-Now we come to the turning point of this year. All this fun had to end some day, right? Well, it did for me randomly where I had to take a decision of leaving the full time contract with Eight Vectors prematurely. But, at the same time I was confident that I would be going for Masters so my future is secure. But the future had other plans, obviously. I had already received rejections from 3 out of the 6 universities I applied to. All my bet was on the results the Masters By Research course in Mechanical Engineering from NUS. Why? Because I was already in conversation with the professor of the Lab that I applied to about the research that I was planning to do. I was confident but it all went crashing down when I received a rejection even from NUS :|
+A very big shoutout to my friend from [Soled.objects](https://www.instagram.com/soled.objects/) who lent his Bambu Lab A1 for my prints because my old Ender 3 just isn't capable of it anymore. Sadly, I have stopped the production (for now ;)) but I still have some stock from the last batch remaining so if you are interested, hit me up.
 
-Now I was at crossroads, either I go to the backup universities I applied to where I was selected, namely TU Delft and SUTD in Singapore, or I ditch the idea of going for Master and get back to working full time. So after a lot of thought, I decided to go on a long due trip with my cousins to Coorg, India. You weren't expecting that, were you :p?
-But, in my defence, this was a much needed trip for me. This was actually my first actual trip and break since 2021 and that is 5 FREAKIN' YEARS! So no regrets at all. The trip helped me clear my kind and allowed me to hit up my industry contacts from the Robotics Community in India to catch up in Bangalore.
+And btw, I love open source so, the designs and the whole assembly tutorial are also open source over at my [Instructables](https://www.instructables.com/A-3D-Printed-Keychain-Fidget-Combo-for-DJ-Lovers/). You can also read the full story behind this project in my blog, [Making The Perfect 3D Printed Giveaway for my Brother's DJ Event](/blogs/dj-console-keychain-event/).
 
-And finally, I decided to ditch the idea of pursuing Masters and continue looking for opportunities. 
+{{<figure src="/shop/dj-console-fidget-keychain/keychains-1.jpg" alt="Hand holding three miniature DJ console keychains in red, purple and yellow" caption="The mini DJ consoles. Yes, the discs actually spin!">}}
 
-## Finding New Opportunities & Automating Cold Outreach with Agents
+## **Chapter 3:** The Rejections, a Much Needed Trip & a Change of Course (pun intended)
+
+Here comes the turning point of 2026. All this fun had to end some day, right? (only for a bit though in hindsight)
+
+It started when I decided to leave my full time contract prematurely around May 2026, since I was somewhat confident that I would get selected in the universities I was hoping for. But the future had other plans, obviously.
+
+I had already received rejections from 3 (my top choices) out of the 6 universities I applied to by that time. However, all my hopes were on the results of the Master's by Research course from NUS (another one of my top choices). Why was I so confident? Well, I was already in conversation with the professor of the lab that I applied to. But, it all came crashing down when I received a rejection even from NUS :|
+
+Now I was at a crossroads: either I go with one of the 2 universities where I got selected (which frankly were not my top choices), or I completely ditch the idea of higher studies and get back to working full time. So, after a lot of thought, I decided to go on a long overdue trip with my cousins to Coorg in Southern India. You weren't expecting that, were you :p?
+
+But, in my defence, this was a much needed trip for me. This was actually my first "actual trip" and break since 2021 and that is 5 FREAKIN' YEARS! So no regrets at all. This trip helped me clear my mind and allowed me to hit up my contacts from the robotics community in India to catch up in Bangalore.
+
+{{<figure src="coorg_edited.jpg" alt="Orange sunset over misty forest hills in Coorg" caption="How could you not think clearly with this view I had from my balcony during my stay in Coorg">}}
+
+Finally, after chatting a lot with different people from different industries and experience levels, I decided to ditch the idea of pursuing a Master's.
+
+## **Chapter 4:** Back to Opportunity Hunting with my AI Agents
 
 This was the most trouble some part. Finding the right opportunities. All the good opportunities I found in India sadly did not offer the compensation I was looking for. Rather than compromising, I decided I would start looking outside. But it was not easy. I decided to take the same pathway I have always taken before: instead of polishing how your profile looks, start doubling down on showcasing your skills with your projects. So thats what I did. I started doubling down on `artemis_mission_simulator`. However, this alone is not enough. You have to do cold outreach, especially if you want to tap into a community outside of your geographical region. And this is the part which troubled me the most. Cold outreach is like a rabbit hole. You can spend all day finding people to reach out to, curating the perfect emails for them, and not pay attention to the other part which matters even more: showcase your work!
 
@@ -64,7 +97,7 @@ And it worked! I was able to reach out and connect with a lot of from robotics c
 
 So I finally, I took the hard decision of changing countries and moving to Germany in September this year!
 
-## The Uncharted Territories Arc Begins: Hallo Germany!
+## **Chapter 5:** Entering Uncharted Territories: Hallo Germany, Humanoids & AI!
 
 Finally, welcome to the present where I am navigating "The Uncharted Territories Arc" of my year. Firstly, I started my work as a Robotics Simulation Engineer in the Testing, Benchmarking and Evaluation team of foundation models at Neura Robotics on 1st of October and I am loving it!! Below is my favorite photo from the first few days at Neura with our own Humanoid, 4NE1 Gen3:
 
@@ -78,11 +111,11 @@ To top it all of, this is my first time working in a company as big as Neura Rob
 
 But, all that said, all this is clearly very daunting but at the end of the day, I enjoy having so many new challenges at my hand. And I am absolutely loving it!
 
-## The Much Needed Side Quests
+## **Side Quests:** The Much Needed Escapes
 
 This year, luckily, I also had a chance to indulge myself into a lot side quests. And, even though I call them side quests, they are arguably one of the major highlights and I hope I can continue with them the next year as well. Here is a summary of all the side quests:
 
-### Started my Calisthenics Journey
+### Started **Calisthenics**: From 0 to a Full Backlever
 
 Believe it or not, this year I started doing Calisthenics!
 
@@ -90,13 +123,13 @@ From roughly Arpil to July, I joined a Calisthenics Academy and started training
 
 Yes above is photo of me doing a full backlever. Even I cannot believe it. But yes. I unlocked a backlever, elbow lever, L Sit hold, partial planche position, 8 body weight pull ups and a multi second handstand hold. This is definitely not the end and next year I am coming for that Muscle Up. Letsss gooooooooo.
 
-### Getting back in touch with my Art
+### Finally **Back to Drawing** with Alcohol.... Markers (gotcha :p)
 
 This year I also got a lot of time to get back in touch with my favorite hobby: putting on headphones, forgetting the world, and just start drawing. It became my hobby to just pack all my stationary, go to a cafe, order a hazelnut iced latte and draw like there is no tomorrow. I finally got to put my 6 year old alcohol markers set to good use. Here are some of the best artworks that I made during all this time:
 
 And don't worry, I am still following the same routine here. Only the cafe and the coffee is different :)
 
-### Getting back to my hobby of Reading Fiction
+### Back to **Books** & Finding a **Book Club**
 
 This is another side quest which very unexpectedly became a major part of my life in just a few weeks. All thanks to my brother who introduced me to the amazing folks at the Delhi NCR Book Club that met every weekend in our favorite cafe. I started attending, quite reluctant of the whole idea if I am being honest. But man, I loved it. The people, the discussions, the vibe and yes obviously the books. It became something to look forward to every week and frankly it had been a long time since I had something like this in my life.
 
@@ -104,7 +137,7 @@ With the help of the bookblub, I was able to read 4 books this year with a 5th o
 
  * Mindset: a non-fiction book that talks about what mindset is. Came in very handy during my GRE prep
  * World War Z: needs no introduction. But one thing for sure, no hate to the movie (I love the movie) but this book is its own thing. And it is amazing.
- * Full Moon Coffee House: a Japanese fiction about a cafe run by cats that finds you when you need it the most. If that doesn't intrigue you, then I don't know what will ¯\_(ツ)_/¯
+ * Full Moon Coffee House: a Japanese fiction about a cafe run by cats that finds you when you need it the most. If that doesn't intrigue you, then I don't know what will ¯\\\_(ツ)\_/¯
  * Upgrade: intriguied in genetics from the latest Spiderman movie, I read this fiction about a person getting genetically upgraded and getting caught in an interesting mess of family, morals, duties, etc.
  * Pompeii (current read): a fictional story around the real volcanic eruption event of Mount Vesuvius in Pompeii.
 
